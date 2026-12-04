@@ -1,11 +1,11 @@
 {
   "name": "dsh-forge",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Build, run and evolve independent forks of DeepSeek Harness Desktop: isolated builds, an AI code editor, a build library and portable .dshbuild archives.",
   "type": "module",
   "main": "lib/index.js",
   "scripts": {
-    "test": "node test/tools.test.mjs && node test/host.test.mjs && node test/client.test.mjs && node test/snapshot.test.mjs",
+    "test": "node test/tools.test.mjs && node test/host.test.mjs && node test/client.test.mjs && node test/snapshot.test.mjs && node test/export.test.mjs",
     "validate": "node scripts/validate.mjs"
   },
   "exports": {

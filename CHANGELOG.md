@@ -4,6 +4,21 @@ All notable changes to DSH Forge are documented here. The format follows
 [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) and the project uses
 [Semantic Versioning](https://semver.org/).
 
+## [1.0.1] — 2026-12-04
+
+### Changed
+
+- Export now saves `.dshbuild` archives to the user's Downloads folder instead of
+  a hidden `forge\exports` directory, so the file is where people look for it.
+  The new `exportDir` setting overrides the destination when a different folder
+  is wanted; the panel shows the exact path after every export.
+
+### Added
+
+- `test/export.test.mjs`: downloads-folder resolution (Electron shell path,
+  localised folder names, `XDG_DOWNLOAD_DIR`, missing folders) and the
+  `exportDir` override.
+
 ## [1.0.0] — 2026-12-04
 
 First public release.

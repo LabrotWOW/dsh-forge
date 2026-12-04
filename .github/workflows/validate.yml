@@ -25,3 +25,5 @@ jobs:
         run: node test\client.test.mjs
       - name: snapshots
         run: node test\snapshot.test.mjs
+      - name: export destination
+        run: node test\export.test.mjs

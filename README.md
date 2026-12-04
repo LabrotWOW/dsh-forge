@@ -98,7 +98,9 @@ no generated bundle.
    rename the window to Nightly"*. Watch the tool calls, review the changed
    files, then launch the build again.
 5. Broke something? **Integrity → restore snapshot**, or export the build as
-   `.dshbuild` before experimenting.
+   `.dshbuild` before experimenting. The archive lands in your Downloads folder;
+   the panel shows the full path after the export, and Settings can point it
+   somewhere else.
 
 ## What a build contains
 

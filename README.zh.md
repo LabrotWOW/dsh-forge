@@ -66,7 +66,8 @@ dsh plugin --profile web add github:LabrotWOW/dsh-forge
 4. **AI 编辑器 → 选择构建 → 选择场景 → 描述任务。** 例如：
    “把 resources\app\package.json 的版本改为 0.3.0，并把窗口标题改为 Nightly”。
    查看工具调用和变更文件，然后再次启动构建。
-5. 弄坏了？**⋯ → 恢复 AI 快照**，或在实验前导出 `.dshbuild`。
+5. 弄坏了？**⋯ → 恢复 AI 快照**，或在实验前导出 `.dshbuild`。归档会保存到
+   系统的“下载”文件夹，导出后面板会显示完整路径，也可在设置中改到别处。
 
 ## 构建内容
 

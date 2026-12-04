@@ -110,6 +110,15 @@ Before a write or edit, `snapshot.js` copies the current file into
 copies the recorded bytes back and deletes files that did not exist before,
 after making a `pre-restore-*` safety snapshot.
 
+## Export destination
+
+`builds.exportBuild()` writes `<build id>-<timestamp>.dshbuild` into
+`builds.exportsDir`. That getter resolves, in order: the `exportDir` setting,
+Electron's `app.getPath('downloads')` (`resolveDownloadsDir()` in `fsutil.js`),
+then the usual `Downloads` / `Загрузки` folders under the home directory, and
+finally `<home>/Downloads`, which is created on demand. Import accepts any
+`.dshbuild` path, so archives can be moved between machines freely.
+
 ## Client bundle
 
 `lib/client.js` is a browser artifact, not an npm module:
