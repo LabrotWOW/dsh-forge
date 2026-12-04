@@ -1,6 +1,0 @@
-{
-  "meta": {
-    "title": "DSH Forge — свои сборки DeepSeek Harness",
-    "description": "Создаёт независимые сборки DeepSeek Harness Desktop: свой код, свои данные, свои ярлыки. Запускает их, хранит библиотеку, экспортирует в .dshbuild и меняет код с помощью ИИ."
-  }
-}

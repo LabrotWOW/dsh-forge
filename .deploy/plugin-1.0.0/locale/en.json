@@ -1,6 +1,0 @@
-{
-  "meta": {
-    "title": "DSH Forge — independent DeepSeek Harness builds",
-    "description": "Creates independent DeepSeek Harness Desktop builds with their own code, data and launchers, runs them, keeps a library, exports .dshbuild packages and edits build code with AI."
-  }
-}

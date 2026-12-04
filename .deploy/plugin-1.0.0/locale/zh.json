@@ -1,6 +1,0 @@
-{
-  "meta": {
-    "title": "DSH Forge — 独立的 DeepSeek Harness 构建",
-    "description": "创建相互独立的 DeepSeek Harness Desktop 构建：独立代码、独立数据、独立启动器。可启动构建、管理构建库、导出 .dshbuild 包，并用 AI 修改构建代码。"
-  }
-}
