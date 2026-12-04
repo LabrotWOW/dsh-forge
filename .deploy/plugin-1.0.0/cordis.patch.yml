@@ -1,0 +1,33 @@
+# DSH Forge — independent forks of DeepSeek Harness Desktop.
+#
+# The bundle inserts one host plugin (`dsh-forge`) that serves the Forge engine
+# over the local HTTP bridge and registers agent tools, plus the web UI
+# (sidebar panel + main panel) shipped in lib/client.js.
+#
+# Every option is optional; an empty config uses the defaults:
+#   buildsRoot: <DSH_HOME>/forge       where builds live (Windows: C:\Users\<you>\.dsh\forge)
+#   installPath: autodetected          DSH Desktop install to copy (via process.execPath)
+#   copyFramework: true                copy exe/dll/pak (false = hardlink them)
+#   copyRuntime: true                  copy resources/runtime (false = hardlink)
+#   seedProfile: true                  seed every build with this profile's config
+#   seedProfilePath: ""                profile to seed from (empty = the running profile)
+#   credentialSharing: false           copy .credentials.yaml into new builds
+#   autoSnapshot: true                 backup the build before AI edits
+#   keepBackups: 3                     number of .dshbackup files kept per build
+#   maxParallelJobs: 1                 concurrent long jobs (create/import/export)
+#   language: ""                       ui language: ru, en, zh (empty = follow the browser)
+- insert:
+    - id: dsh-forge
+      name: "dsh-forge"
+      config:
+        buildsRoot: ""
+        installPath: ""
+        copyFramework: true
+        copyRuntime: true
+        seedProfile: true
+        seedProfilePath: ""
+        credentialSharing: false
+        autoSnapshot: true
+        keepBackups: 3
+        maxParallelJobs: 1
+        language: ""

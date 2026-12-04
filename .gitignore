@@ -1,0 +1,17 @@
+# Зависимости и артефакты разработки
+node_modules/
+.deploy/
+.test/
+.tools/
+*.log
+launch.log
+Thumbs.db
+desktop.ini
+
+# Собранные архивы сборок
+*.dshbuild
+
+# Локальные секреты
+.env
+.credentials*
+credentials*

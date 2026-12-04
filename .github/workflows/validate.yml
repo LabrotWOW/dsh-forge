@@ -1,0 +1,27 @@
+name: validate
+
+on:
+  push:
+  pull_request:
+
+jobs:
+  check:
+    runs-on: windows-latest
+    strategy:
+      matrix:
+        node: ['22', '24']
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: ${{ matrix.node }}
+      - name: manifest, locales, docs, syntax
+        run: node scripts\validate.mjs
+      - name: file tools
+        run: node test\tools.test.mjs
+      - name: host bridge and tool schemas
+        run: node test\host.test.mjs
+      - name: client bundle, slots, dictionaries
+        run: node test\client.test.mjs
+      - name: snapshots
+        run: node test\snapshot.test.mjs
