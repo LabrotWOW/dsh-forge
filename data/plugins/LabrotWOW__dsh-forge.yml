@@ -1,0 +1,6 @@
+url: "https://github.com/LabrotWOW/dsh-forge"
+name: "LabrotWOW/dsh-forge"
+category: "dev"
+description:
+  en: "Creates independent DeepSeek Harness builds with their own code and data, launches them, and lets an AI agent or a person edit them."
+  zh: "创建拥有独立代码与数据的 DeepSeek Harness 构建，可启动，并可用 AI 代理或手动修改。"
