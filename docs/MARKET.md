@@ -59,7 +59,8 @@ icon: https://raw.githubusercontent.com/LabrotWOW/dsh-forge/main/assets/icon.png
 
 ## Repository-side extras (already prepared)
 
-- `screenshots.json` at the package root, listing `docs/screenshots/launch.png`.
+- `screenshots.json` at the package root, listing `docs/screenshots/builds.png`
+  and `docs/screenshots/ai-editor.png`.
   Relative paths are resolved against that file and must stay inside the
   repository. Storefronts show 1–8 images and fall back to images extracted from
   the README when the file is absent; declaring them only controls the order.

@@ -21,7 +21,13 @@ A build can be edited by hand or by the built-in **AI editor**: describe the tas
 in plain language, and the assistant reads the build's files, edits them and runs
 checks in that build's directory.
 
-![A DSH build created and launched by DSH Forge: its own window, profile and session list](docs/screenshots/launch.png)
+![The library: one independent build, launched and running next to the original](docs/screenshots/builds.png)
+
+The AI editor works inside the selected build only: it reads the build's own
+`resources\app`, edits the theme, a panel or a tool, then runs checks and reports
+the files it changed.
+
+![The AI editor: a request in plain language, the tool trace, and the files it touched](docs/screenshots/ai-editor.png)
 
 ---
 
